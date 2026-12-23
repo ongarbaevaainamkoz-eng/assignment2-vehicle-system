@@ -20,7 +20,7 @@ java -cp out Main
 ```
 
 ## Screenshots
-
+docs/screenshots/output.png
 ## Reflection
 
 Inheritance and abstraction avoided duplicating common vehicle data and allowed uniform processing in a `Vehicle[]` array, while method overriding let each vehicle start, stop, and describe itself differently.
